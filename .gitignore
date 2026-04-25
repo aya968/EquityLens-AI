@@ -1,0 +1,16 @@
+# 1. API Keys and Secrets (CRITICAL)
+.env
+
+# 2. Python Virtual Environment (The large 'EquityLens' folder in your image)
+EquityLens/
+venv/
+env/
+
+# 3. Cache and Compiled Files
+__pycache__/
+*.pyc
+
+# 4. Project Generated Folders (Created when you tested the app)
+temp/
+db_*/
+
