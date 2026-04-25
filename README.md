@@ -36,7 +36,8 @@
 ├── .gitignore              # Git ignore rules
 └── README.md               # Documentation
 
-## ⚙️ Installation & Setup
+```
+##⚙️ Installation & Setup
 
 1. **Clone the repository:**
    ```bash
@@ -46,15 +47,13 @@
    ```bash
    pip install -r requirements.txt
  
-3. **Configure Environment Variables:**
-    Create a .env file in the root directory and add your Groq API Key:
-   ```
+3.**Configure Environment Variables:**
+   Create a .env file in the root directory and add your Groq API Key:
    GROQ_API_KEY=your_actual_key_here
 
 4. **Run the Application:**
    ```bash
    streamlit run app.py
-
 ## 🧠 System Workflow
 
 1. **Ingestion:** User uploads a 10-K report via the Streamlit sidebar.
